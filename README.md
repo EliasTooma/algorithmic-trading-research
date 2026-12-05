@@ -1,2 +1,45 @@
-# algorithmic-trading-research
-An ongoing quantitative finance research project focused on algorithmic trading, market behavior, statistical analysis, strategy backtesting, risk management, and automated trading using Python.
+# Algorithmic Trading Research
+
+**Author:** Elias Tooma  
+**Project initiated:** November 2026  
+**Status:** Active Research & Development
+
+## Project Overview
+
+This independent quantitative finance research project investigates the development, evaluation, and implementation of automated trading strategies across equity ETFs and cryptocurrency markets.
+
+The project combines financial theory, statistical analysis, Python programming, historical market data, portfolio optimization, and automated trading infrastructure.
+
+## Research Objectives
+
+- Develop and evaluate systematic trading strategies.
+- Analyze momentum, trend-following, and asset rotation strategies.
+- Conduct historical backtesting and benchmark comparisons.
+- Evaluate risk-adjusted returns, volatility, and maximum drawdown.
+- Incorporate transaction costs and portfolio risk controls.
+- Develop automated paper-trading infrastructure.
+- Investigate machine learning applications in financial markets.
+
+## Technology Stack
+
+- Python
+- Google Colab
+- Pandas and NumPy
+- Alpaca Trading API
+- Linux
+- Raspberry Pi
+- Systemd
+
+## Research Documentation
+
+This repository documents the project's research methodology, development milestones, experimental results, technical challenges, and ongoing improvements.
+
+## Disclaimer
+
+All reported backtesting and paper-trading results are simulated and do not represent actual investment returns.
+
+## Intellectual Property
+
+Copyright © 2026 Elias Tooma. All rights reserved.
+
+The underlying trading algorithms and proprietary source code are not publicly distributed.
